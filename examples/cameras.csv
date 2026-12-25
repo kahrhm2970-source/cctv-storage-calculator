@@ -1,0 +1,5 @@
+name,count,bitrate_mbps,hours_per_day,motion_percent
+مداخل رئيسية,8,6,24,100
+مواقف,16,4,24,60
+ممرات داخلية,24,2,24,40
+مخازن,4,4,12,50
